@@ -1,0 +1,15 @@
+import flet as ft
+
+
+def main(page: ft.Page) -> None:
+    page.title = "Meine eigene Seite"
+    page.horizontal_alignment = ft.CrossAxisAlignment.CENTER
+    page.vertical_alignment = ft.MainAxisAlignment.CENTER
+    page.add(
+        ft.Text("Hallo von Rainer!", size=32, weight=ft.FontWeight.BOLD),
+        ft.Text("Meine erste eigene Seite."),
+    )
+
+
+if __name__ == "__main__":
+    ft.run(lambda page: main(page))
