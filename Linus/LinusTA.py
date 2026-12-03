@@ -162,7 +162,7 @@ def main(page: ft.Page) -> None:
         else:
             background, foreground = "#333333", "#FFFFFF"
 
-        def on_click() -> None:
+        def on_click(_: ft.ControlEvent) -> None:
             calculator.press(label)
             display.value = calculator.display
 
