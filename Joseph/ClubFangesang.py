@@ -1,6 +1,6 @@
 from typing import Any
 
-import flet as ft
+import flet as ft  # ty: ignore[import-not-found]
 
 
 @ft.component
