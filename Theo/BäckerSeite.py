@@ -1,11 +1,12 @@
-import flet as ft
+from flask import Flask
+
+app = Flask(__name__)
 
 
-def main(page: ft.Page) -> None:
-    page.add(
-        ft.Text("Hallo vom P-Seminar!", size=32),
-        ft.Text("Meine erste eigene Seite."),
-    )
+@app.route("/")
+def index() -> str:
+    return "<h1>Hallo vom P-Seminar!</h1><p>Meine erste eigene Seite.</p>"
+
 
 if __name__ == "__main__":
-    ft.run(main)
+    app.run(debug=True)
